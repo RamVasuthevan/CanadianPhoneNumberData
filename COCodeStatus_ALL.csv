@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-09
+,,,,,,,,,2026-12-10
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -5546,7 +5546,7 @@
 263,943,"Available","N",,,,,,
 263,944,"Available","N",,,,,,
 263,945,"TBP Test Code","Y","Montreal","QC","Videotron Ltd.","328F","2025-04-02","TBP Test Code"
-263,946,"TBP Test Code","Y","Montreal","QC","Bell Canada","8050","2025-04-09","TBP Test Code"
+263,946,"Recovered/Aging","N",,,,,,
 263,947,"Available","N",,,,,,
 263,948,"Available","N",,,,,,
 263,949,"Available","N",,,,,,
