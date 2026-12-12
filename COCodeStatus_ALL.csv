@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-10
+,,,,,,,,,2026-12-11
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -23518,7 +23518,7 @@
 548,515,"In Service","N","Leamington","ON","Fibernetics Corporation","464D","2023-03-01",
 548,516,"In Service","N","Tecumseh","ON","Fibernetics Corporation","464D","2023-03-01",
 548,517,"In Service","N","Windsor","ON","Fibernetics Corporation","464D","2023-03-01",
-548,518,"Assigned","N","Port Elgin","ON","Fibernetics Corporation","464D","2026-04-21",
+548,518,"In Service","N","Port Elgin","ON","Fibernetics Corporation","464D","2026-04-21",
 548,519,"Not Available","N",,,,,,"Home NPA"
 548,520,"In Service","N","New Hamburg","ON","IXICA Communications Inc.","812H","2021-11-12",
 548,521,"In Service","N","London","ON","Bragg Communications Inc.","4878","2025-12-16",
@@ -38203,18 +38203,18 @@
 782,800,"In Service","N","Sydney","NS","Iristel Inc.","154E","2017-08-09",
 782,801,"In Service","N","Sydney","NS","Iristel Inc.","154E","2021-08-06",
 782,802,"In Service","N","Sydney","NS","Iristel Inc.","154E","2024-03-25",
-782,803,"Available","N",,,,,,
-782,804,"Available","N",,,,,,
-782,805,"Available","N",,,,,,
-782,806,"Available","N",,,,,,
-782,807,"Available","N",,,,,,
+782,803,"Assigned","N","Carleton","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
+782,804,"Assigned","N","Meteghan","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
+782,805,"Assigned","N","Port Maitland","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
+782,806,"Assigned","N","Saulnierville","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
+782,807,"Assigned","N","Weymouth","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
 782,808,"In Service","N","Stewiacke","NS","ISP Telecom Inc.","4727","2021-12-02",
 782,809,"In Service","N","Truro","NS","ISP Telecom Inc.","4727","2021-12-02",
 782,810,"Moratorium on Assignment","N",,,,,,
 782,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
 782,812,"In Service","N","Liverpool","NS","Iristel Inc.","154E","2021-02-10",
 782,813,"In Service","N","Liverpool","NS","Iristel Inc.","154E","2024-08-26",
-782,814,"Available","N",,,,,,
+782,814,"Assigned","N","Freeport","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
 782,815,"Available","N",,,,,,
 782,816,"Available","N",,,,,,
 782,817,"Available","N",,,,,,
