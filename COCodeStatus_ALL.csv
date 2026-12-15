@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-13
+,,,,,,,,,2026-12-14
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -9024,7 +9024,7 @@
 354,421,"Available","N",,,,,,
 354,422,"Available","N",,,,,,
 354,423,"Available","N",,,,,,
-354,424,"Assigned","N","Farnham","QC","Cogeco Connexion Inc.","221K","2026-03-30",
+354,424,"In Service","N","Farnham","QC","Cogeco Connexion Inc.","221K","2026-03-30",
 354,425,"Assigned","N","Contrecoeur","QC","Cogeco Connexion Inc.","221K","2026-04-27",
 354,426,"Available","N",,,,,,
 354,427,"Available","N",,,,,,
@@ -19788,7 +19788,7 @@
 468,785,"Available","N",,,,,,
 468,786,"Available","N",,,,,,
 468,787,"In Service","N","Val-D'Or","QC","Cogeco Connexion Inc.","221K","2026-03-30",
-468,788,"Assigned","N","Mont-Laurier","QC","Cogeco Connexion Inc.","221K","2026-03-30",
+468,788,"In Service","N","Mont-Laurier","QC","Cogeco Connexion Inc.","221K","2026-03-30",
 468,789,"Available","N",,,,,,
 468,790,"Available","N",,,,,,
 468,791,"Available","N",,,,,,
@@ -23744,7 +23744,7 @@
 548,741,"Available","N",,,,,,
 548,742,"Available","N",,,,,,
 548,743,"Available","N",,,,,,
-548,744,"Assigned","N","Tillsonburg","ON","Cogeco Connexion Inc.","221K","2026-03-30",
+548,744,"In Service","N","Tillsonburg","ON","Cogeco Connexion Inc.","221K","2026-03-30",
 548,745,"Assigned","N","Ingersoll","ON","Cogeco Connexion Inc.","221K","2026-04-29",
 548,746,"Available","N",,,,,,
 548,747,"Assigned","N","Kitchener-Waterloo","ON","TELUS Mobility","8303","2026-10-02",
