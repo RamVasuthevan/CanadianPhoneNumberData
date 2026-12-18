@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-16
+,,,,,,,,,2026-12-17
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -9025,7 +9025,7 @@
 354,422,"Available","N",,,,,,
 354,423,"Available","N",,,,,,
 354,424,"In Service","N","Farnham","QC","Cogeco Connexion Inc.","221K","2026-03-30",
-354,425,"Assigned","N","Contrecoeur","QC","Cogeco Connexion Inc.","221K","2026-04-27",
+354,425,"In Service","N","Contrecoeur","QC","Cogeco Connexion Inc.","221K","2026-04-27",
 354,426,"Available","N",,,,,,
 354,427,"Available","N",,,,,,
 354,428,"Available","N",,,,,,
@@ -10804,8 +10804,8 @@
 367,601,"Available","N",,,,,,
 367,602,"Available","N",,,,,,
 367,603,"Available","N",,,,,,
-367,604,"Assigned","N","Saint-Jean-Port-Joli","QC","Cogeco Connexion Inc.","221K","2026-04-27",
-367,605,"Assigned","N","Chibougamau","QC","Cogeco Connexion Inc.","221K","2026-04-27",
+367,604,"In Service","N","Saint-Jean-Port-Joli","QC","Cogeco Connexion Inc.","221K","2026-04-27",
+367,605,"In Service","N","Chibougamau","QC","Cogeco Connexion Inc.","221K","2026-04-27",
 367,606,"Available","N",,,,,,
 367,607,"Available","N",,,,,,
 367,608,"In Service","N","Quebec","QC","ISP Telecom Inc.","4727","2025-08-25",
@@ -23745,7 +23745,7 @@
 548,742,"Available","N",,,,,,
 548,743,"Available","N",,,,,,
 548,744,"In Service","N","Tillsonburg","ON","Cogeco Connexion Inc.","221K","2026-03-30",
-548,745,"Assigned","N","Ingersoll","ON","Cogeco Connexion Inc.","221K","2026-04-29",
+548,745,"In Service","N","Ingersoll","ON","Cogeco Connexion Inc.","221K","2026-04-29",
 548,746,"Available","N",,,,,,
 548,747,"Assigned","N","Kitchener-Waterloo","ON","TELUS Mobility","8303","2026-10-02",
 548,748,"Available","N",,,,,,
