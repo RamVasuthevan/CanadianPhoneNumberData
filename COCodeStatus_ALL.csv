@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-19
+,,,,,,,,,2026-12-20
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -611,7 +611,7 @@
 204,808,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2011-09-06",
 204,809,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2011-12-22",
 204,810,"Moratorium on Assignment","N",,,,,,
-204,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+204,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 204,812,"In Service","N","Morden","MB","Provincial Tel Inc.","498E","2012-01-19",
 204,813,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2012-04-20",
 204,814,"In Service","N","Portage La Prairie","MB","Distributel","081E","2013-02-15",
@@ -1411,7 +1411,7 @@
 226,808,"In Service","N","Kitchener-Waterloo","ON","Rogers Communications Canada Inc. (Wireless)","8821","2007-09-27",
 226,809,"In Service","N","Shakespeare","ON","Mornington Communications Co-operative Ltd.","400E","2021-04-07",
 226,810,"Moratorium on Assignment","N",,,,,,
-226,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+226,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 226,812,"In Service","N","Kitchener-Waterloo","ON","Distributel","082E","2015-06-30",
 226,813,"In Service","N","London","ON","Distributel","082E","2015-06-30",
 226,814,"In Service","N","Ailsa Craig","ON","TekSavvy Solutions Inc","548H","2021-02-05",
@@ -2211,7 +2211,7 @@
 236,808,"In Service","N","Vancouver","BC","Rogers Communications Canada Inc. (Wireless)","8821","2018-03-19",
 236,809,"Available","N",,,,,,
 236,810,"Moratorium on Assignment","N",,,,,,
-236,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+236,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 236,812,"In Service","N","New Westminster","BC","Fibernetics Corporation","464D","2024-07-22",
 236,813,"In Service","N","North Vancouver","BC","Fibernetics Corporation","464D","2024-07-22",
 236,814,"In Service","N","West Vancouver","BC","Fibernetics Corporation","464D","2024-07-22",
@@ -3011,7 +3011,7 @@
 249,808,"In Service","N","Markstay","ON","Iristel Inc.","154E","2024-09-26",
 249,809,"In Service","N","Sudbury","ON","Iristel Inc.","154E","2024-10-11",
 249,810,"Moratorium on Assignment","N",,,,,,
-249,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+249,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 249,812,"Available","N",,,,,,
 249,813,"Available","N",,,,,,
 249,814,"Available","N",,,,,,
@@ -3811,7 +3811,7 @@
 250,808,"In Service","N","Kelowna","BC","TELUS Mobility","8301","2003-11-07",
 250,809,"In Service","N","Penticton","BC","TELUS","8086",,
 250,810,"Moratorium on Assignment","N",,,,,,
-250,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+250,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 250,812,"In Service","N","Victoria","BC","TELUS Mobility","8301",,
 250,813,"In Service","N","Victoria","BC","Fido Solutions Inc.","5643","1999-09-02",
 250,814,"In Service","N","Revelstoke","BC","TELUS","8086",,
@@ -4611,7 +4611,7 @@
 257,808,"Available","N",,,,,,
 257,809,"Available","N",,,,,,
 257,810,"Moratorium on Assignment","N",,,,,,
-257,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+257,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 257,812,"Available","N",,,,,,
 257,813,"Available","N",,,,,,
 257,814,"Available","N",,,,,,
@@ -5411,7 +5411,7 @@
 263,808,"Available","N",,,,,,
 263,809,"Available","N",,,,,,
 263,810,"Moratorium on Assignment","N",,,,,,
-263,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+263,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 263,812,"Available","N",,,,,,
 263,813,"Available","N",,,,,,
 263,814,"Available","N",,,,,,
@@ -6211,7 +6211,7 @@
 273,808,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 273,809,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 273,810,"Moratorium on Assignment","N",,,,,,
-273,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+273,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 273,812,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 273,813,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 273,814,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
@@ -7011,7 +7011,7 @@
 289,808,"In Service","N","Hamilton","ON","TELUS Mobility","8303","2006-01-24",
 289,809,"In Service","N","Richmond Hill","ON","Iristel Inc.","154E","2007-10-23",
 289,810,"Moratorium on Assignment","N",,,,,,
-289,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+289,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 289,812,"In Service","N","Burlington","ON","Iristel Inc.","154E","2007-12-19",
 289,813,"In Service","N","Oakville","ON","Iristel Inc.","154E","2007-12-19",
 289,814,"In Service","N","Streetsville","ON","Iristel Inc.","154E","2007-12-19",
@@ -7811,7 +7811,7 @@
 306,808,"In Service","N","Saskatoon","SK","Distributel","081E","2016-04-26",
 306,809,"In Service","N","Weyburn","SK","SaskTel Mobility","9868","2015-12-04",
 306,810,"Moratorium on Assignment","N",,,,,,
-306,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+306,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 306,812,"In Service","N","Nipawin","SK","SaskTel Mobility","9868","2010-11-29",
 306,813,"In Service","N","Porcupine Plain","SK","SaskTel Mobility","9868","2010-11-29",
 306,814,"In Service","N","Preeceville","SK","SaskTel Mobility","9868","2010-11-29",
@@ -8611,7 +8611,7 @@
 343,808,"In Service","N","Ottawa-Hull","ON","Iristel Inc.","154E","2019-07-30",
 343,809,"In Service","N","Ottawa-Hull","ON","Iristel Inc.","154E","2019-07-30",
 343,810,"Moratorium on Assignment","N",,,,,,
-343,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+343,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 343,812,"Available","N",,,,,,
 343,813,"Available","N",,,,,,
 343,814,"Available","N",,,,,,
@@ -9411,7 +9411,7 @@
 354,808,"Available","N",,,,,,
 354,809,"Available","N",,,,,,
 354,810,"Moratorium on Assignment","N",,,,,,
-354,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+354,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 354,812,"Available","N",,,,,,
 354,813,"Available","N",,,,,,
 354,814,"Available","N",,,,,,
@@ -10211,7 +10211,7 @@
 365,808,"In Service","N","Oshawa","ON","Iristel Inc.","154E","2018-03-07",
 365,809,"In Service","N","Aurora","ON","Iristel Inc.","154E","2019-05-03",
 365,810,"Moratorium on Assignment","N",,,,,,
-365,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+365,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 365,812,"In Service","N","Blackstock","ON","Fibernetics Corporation","464D","2021-09-27",
 365,813,"In Service","N","Hampton","ON","Fibernetics Corporation","464D","2021-09-27",
 365,814,"In Service","N","Newtonville","ON","Fibernetics Corporation","464D","2021-09-27",
@@ -11011,7 +11011,7 @@
 367,808,"In Service","N","St-Tite-des-Caps","QC","Iristel Inc.","154E","2024-05-27",
 367,809,"In Service","N","Port-Cartier","QC","Iristel Inc.","154E","2024-05-23",
 367,810,"Moratorium on Assignment","N",,,,,,
-367,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+367,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 367,812,"Available","N",,,,,,
 367,813,"Available","N",,,,,,
 367,814,"Available","N",,,,,,
@@ -11811,7 +11811,7 @@
 368,808,"Available","N",,,,,,
 368,809,"Available","N",,,,,,
 368,810,"Moratorium on Assignment","N",,,,,,
-368,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+368,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 368,812,"Available","N",,,,,,
 368,813,"Available","N",,,,,,
 368,814,"Available","N",,,,,,
@@ -12611,7 +12611,7 @@
 382,808,"Available","N",,,,,,
 382,809,"Available","N",,,,,,
 382,810,"Moratorium on Assignment","N",,,,,,
-382,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+382,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 382,812,"Available","N",,,,,,
 382,813,"Available","N",,,,,,
 382,814,"Available","N",,,,,,
@@ -13411,7 +13411,7 @@
 403,808,"In Service","N","Calgary","AB","TELUS Mobility","8301","2001-01-15",
 403,809,"In Service","N","Calgary","AB","TELUS Mobility","8301","1999-09-27",
 403,810,"Moratorium on Assignment","N",,,,,,
-403,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+403,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 403,812,"In Service","N","Canmore","AB","Distributel","081E","2010-01-29",
 403,813,"In Service","N","Calgary","AB","TELUS Mobility","8301",,
 403,814,"In Service","N","Strathmore","AB","Distributel","081E","2010-02-02",
@@ -14211,7 +14211,7 @@
 416,808,"In Service","N","Toronto","ON","Bell Canada","8051",,
 416,809,"In Service","N","Toronto","ON","Bell Mobility","6574",,
 416,810,"Moratorium on Assignment","N",,,,,,
-416,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+416,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 416,812,"In Service","N","Toronto","ON","Bell Canada","8051",,
 416,813,"In Service","N","Toronto","ON","Bell Canada","8051",,
 416,814,"In Service","N","Toronto","ON","Bell Canada","8051",,
@@ -15011,7 +15011,7 @@
 418,808,"In Service","N","Quebec","QC","TELUS Mobility","8303","2000-06-28",
 418,809,"In Service","N","Quebec","QC","TELUS Mobility","8303","2004-06-01",
 418,810,"Moratorium on Assignment","N",,,,,,
-418,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+418,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 418,812,"In Service","N","Chicoutimi","QC","Bell Mobility","6574","2001-05-31",
 418,813,"In Service","N","Pont-Rouge","QC","TELUS Quebec","8083","2002-03-15",
 418,814,"In Service","N","Thetford Mines","QC","TELUS Mobility","8303","2001-06-15",
@@ -15811,7 +15811,7 @@
 428,808,"Available","N",,,,,,
 428,809,"Available","N",,,,,,
 428,810,"Moratorium on Assignment","N",,,,,,
-428,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+428,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 428,812,"Available","N",,,,,,
 428,813,"Available","N",,,,,,
 428,814,"Available","N",,,,,,
@@ -16611,7 +16611,7 @@
 431,808,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2018-07-05",
 431,809,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2019-09-09",
 431,810,"Moratorium on Assignment","N",,,,,,
-431,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+431,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 431,812,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2019-09-09",
 431,813,"In Service","N","Winnipeg","MB","Iristel Inc.","154E","2019-09-09",
 431,814,"In Service","N","Oakbank","MB","Iristel Inc.","154E","2019-09-24",
@@ -17411,7 +17411,7 @@
 437,808,"In Service","N","Toronto","ON","Fido Solutions Inc.","5643","2023-02-22",
 437,809,"In Service","N","Toronto","ON","Rogers Communications Canada Inc. (Wireless)","8821","2023-07-14",
 437,810,"Moratorium on Assignment","N",,,,,,
-437,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+437,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 437,812,"Available","N",,,,,,
 437,813,"Available","N",,,,,,
 437,814,"Available","N",,,,,,
@@ -18211,7 +18211,7 @@
 438,808,"In Service","N","Montreal","QC","Iristel Inc.","154E","2011-12-01",
 438,809,"In Service","N","Montreal","QC","Iristel Inc.","154E","2011-12-01",
 438,810,"Moratorium on Assignment","N",,,,,,
-438,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+438,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 438,812,"In Service","N","Montreal","QC","Iristel Inc.","154E","2011-12-01",
 438,813,"In Service","N","Montreal","QC","Iristel Inc.","154E","2012-02-27",
 438,814,"In Service","N","Montreal","QC","Iristel Inc.","154E","2012-02-27",
@@ -19011,7 +19011,7 @@
 450,808,"In Service","N","Sorel","QC","TELUS Mobility","8303","2005-08-23",
 450,809,"In Service","N","Varennes","QC","Iristel Inc.","154E","2008-09-15",
 450,810,"Moratorium on Assignment","N",,,,,,
-450,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+450,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 450,812,"In Service","N","St-Lambert","QC","Videotron Ltd.","8306","2008-02-06",
 450,813,"In Service","N","Beloeil","QC","Videotron Ltd.","8306","2008-02-12",
 450,814,"In Service","N","Dunham","QC","Videotron Ltd.","8306","2005-03-07",
@@ -19811,7 +19811,7 @@
 468,808,"Available","N",,,,,,
 468,809,"Available","N",,,,,,
 468,810,"Moratorium on Assignment","N",,,,,,
-468,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+468,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 468,812,"Available","N",,,,,,
 468,813,"Available","N",,,,,,
 468,814,"Available","N",,,,,,
@@ -20611,7 +20611,7 @@
 474,808,"Available","N",,,,,,
 474,809,"Available","N",,,,,,
 474,810,"Moratorium on Assignment","N",,,,,,
-474,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+474,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 474,812,"Available","N",,,,,,
 474,813,"Available","N",,,,,,
 474,814,"Available","N",,,,,,
@@ -21411,7 +21411,7 @@
 506,808,"In Service","N","Sussex","NB","Iristel Inc.","154E","2014-09-19",
 506,809,"In Service","N","Campbellton","NB","Iristel Inc.","154E","2017-11-21",
 506,810,"Moratorium on Assignment","N",,,,,,
-506,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+506,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 506,812,"In Service","N","Meductic","NB","Rogers Communications Canada Inc. (Cable)","743B","2010-06-04",
 506,813,"In Service","N","St. Stephen","NB","Rogers Communications Canada Inc. (Cable)","743B","2010-06-18",
 506,814,"In Service","N","St. Andrews","NB","Rogers Communications Canada Inc. (Cable)","743B","2010-06-18",
@@ -22211,7 +22211,7 @@
 514,808,"In Service","N","Montreal","QC","TELUS Mobility","8303",,
 514,809,"In Service","N","Montreal","QC","TELUS Mobility","8303","2001-11-02",
 514,810,"Moratorium on Assignment","N",,,,,,
-514,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+514,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 514,812,"In Service","N","Montreal","QC","Fido Solutions Inc.","5643",,
 514,813,"In Service","N","Montreal","QC","Fido Solutions Inc.","5643",,
 514,814,"In Service","N","Montreal","QC","Fido Solutions Inc.","5643",,
@@ -23011,7 +23011,7 @@
 519,808,"In Service","N","London","ON","TELUS Mobility","8303","2000-10-31",
 519,809,"In Service","N","Chatham","ON","TELUS Mobility","8303","2000-09-11",
 519,810,"Moratorium on Assignment","N",,,,,,
-519,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+519,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 519,812,"In Service","N","Lucknow","ON","Huron Telecommunications Co-operative Ltd.","405E","2006-11-29",
 519,813,"In Service","N","Corunna","ON","TELUS Integrated Communications","2782","2006-04-21",
 519,814,"In Service","N","Stratford","ON","Mornington Communications Co-operative Ltd.","400E","2007-01-16",
@@ -23811,7 +23811,7 @@
 548,808,"In Service","N","Guelph","ON","IXICA Communications Inc.","812H","2021-04-05",
 548,809,"Available","N",,,,,,
 548,810,"Moratorium on Assignment","N",,,,,,
-548,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+548,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 548,812,"Available","N",,,,,,
 548,813,"In Service","N","Glencoe","ON","ISP Telecom Inc.","4727","2023-08-01",
 548,814,"Available","N",,,,,,
@@ -24611,7 +24611,7 @@
 568,808,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 568,809,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 568,810,"Moratorium on Assignment","N",,,,,,
-568,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+568,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 568,812,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 568,813,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 568,814,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
@@ -25411,7 +25411,7 @@
 579,808,"In Service","N","Terrebonne","QC","Comwave Networks","160G","2013-11-06",
 579,809,"In Service","N","St-Bruno","QC","Iristel Inc.","154E","2014-12-05",
 579,810,"Moratorium on Assignment","N",,,,,,
-579,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+579,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 579,812,"Available","N",,,,,,
 579,813,"Available","N",,,,,,
 579,814,"Available","N",,,,,,
@@ -26211,7 +26211,7 @@
 581,808,"In Service","N","St-Tite-des-Caps","QC","Iristel Inc.","154E","2017-10-04",
 581,809,"In Service","N","Port-Cartier","QC","Iristel Inc.","154E","2018-07-17",
 581,810,"Moratorium on Assignment","N",,,,,,
-581,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+581,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 581,812,"In Service","N","Quebec","QC","Iristel Inc.","154E","2016-02-19",
 581,813,"In Service","N","Beauceville","QC","TELUS Quebec","2243","2012-11-23",
 581,814,"In Service","N","Quebec","QC","TELUS Quebec","2243","2013-04-16",
@@ -27011,7 +27011,7 @@
 584,808,"Available","N",,,,,,
 584,809,"Available","N",,,,,,
 584,810,"Moratorium on Assignment","N",,,,,,
-584,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+584,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 584,812,"Available","N",,,,,,
 584,813,"Available","N",,,,,,
 584,814,"Available","N",,,,,,
@@ -27811,7 +27811,7 @@
 587,808,"In Service","N","Acme","AB","IXICA Communications Inc.","812H","2018-04-26",
 587,809,"In Service","N","Fox Creek","AB","Iristel Inc.","154E","2016-02-04",
 587,810,"Moratorium on Assignment","N",,,,,,
-587,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+587,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 587,812,"In Service","N","Grande Cache","AB","Iristel Inc.","154E","2016-02-04",
 587,813,"In Service","N","Lethbridge","AB","Iristel Inc.","154E","2016-02-16",
 587,814,"In Service","N","Medicine Hat","AB","Iristel Inc.","154E","2016-02-18",
@@ -28611,7 +28611,7 @@
 604,808,"In Service","N","New Westminster","BC","Rogers Communications Canada Inc. (Wireless)","8821",,
 604,809,"In Service","N","Vancouver","BC","TELUS Mobility","8301","1999-09-02",
 604,810,"Moratorium on Assignment","N",,,,,,
-604,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+604,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 604,812,"In Service","N","Vancouver","BC","TELUS Mobility","8301","1999-09-02",
 604,813,"In Service","N","New Westminster","BC","TELUS Mobility","8301",,
 604,814,"In Service","N","Mission","BC","TELUS","8086",,
@@ -29411,7 +29411,7 @@
 613,808,"In Service","N","Ottawa-Hull","ON","TELUS Mobility","8303","2001-09-26",
 613,809,"In Service","N","Ottawa-Hull","ON","TELUS Mobility","8303","2010-10-20",
 613,810,"Moratorium on Assignment","N",,,,,,
-613,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+613,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 613,812,"In Service","N","Perth","ON","TELUS Mobility","8303","2000-10-06",
 613,813,"In Service","N","Belleville","ON","TELUS Mobility","8303","1999-10-27",
 613,814,"In Service","N","Brighton","ON","Fibernetics Corporation","464D","2013-05-22",
@@ -30211,7 +30211,7 @@
 639,808,"In Service","N","Norquay","SK","Access Communications Co-operative Limited","280H","2025-06-02","Limited availability - available outside Lloydminster and Marshall EAS"
 639,809,"In Service","N","Davidson","SK","Iristel Inc.","154E","2020-09-04",
 639,810,"Moratorium on Assignment","N",,,,,,
-639,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+639,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 639,812,"In Service","N","Biggar","SK","Iristel Inc.","154E","2022-01-20",
 639,813,"In Service","N","Radville","SK","Bell Mobility","6574","2017-06-07",
 639,814,"In Service","N","Redvers","SK","Bell Mobility","6574","2017-06-07",
@@ -31011,7 +31011,7 @@
 647,808,"In Service","N","Toronto","ON","Rogers Communications Canada Inc. (Wireless)","8821","2007-10-25",
 647,809,"In Service","N","Toronto","ON","Videotron Ltd.","787G","2017-11-01",
 647,810,"Moratorium on Assignment","N",,,,,,
-647,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+647,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 647,812,"In Service","N","Toronto","ON","ISP Telecom Inc.","4727","2011-11-15",
 647,813,"In Service","N","Toronto","ON","ISP Telecom Inc.","4727","2011-11-15",
 647,814,"In Service","N","Toronto","ON","ISP Telecom Inc.","4727","2011-11-15",
@@ -31811,7 +31811,7 @@
 672,808,"Available","N",,,,,,
 672,809,"Available","N",,,,,,
 672,810,"Moratorium on Assignment","N",,,,,,
-672,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+672,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 672,812,"Available","N",,,,,,
 672,813,"Available","N",,,,,,
 672,814,"Available","N",,,,,,
@@ -32611,7 +32611,7 @@
 683,808,"Available","N",,,,,,
 683,809,"Available","N",,,,,,
 683,810,"Moratorium on Assignment","N",,,,,,
-683,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+683,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 683,812,"Available","N",,,,,,
 683,813,"Available","N",,,,,,
 683,814,"Available","N",,,,,,
@@ -33411,7 +33411,7 @@
 705,808,"In Service","N","Peterborough","ON","Videotron Ltd.","383F","2011-03-01",
 705,809,"In Service","N","Haliburton","ON","Iristel Inc.","154E","2015-09-28",
 705,810,"Moratorium on Assignment","N",,,,,,
-705,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+705,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 705,812,"In Service","N","Barrie","ON","Rogers Communications Canada Inc. (Cable)","8377","2004-05-19",
 705,813,"In Service","N","Peterborough","ON","TELUS Integrated Communications","2782","2011-08-29",
 705,814,"In Service","N","Barrie","ON","Rogers Communications Canada Inc. (Cable)","8377","2005-12-21",
@@ -34211,7 +34211,7 @@
 709,808,"In Service","N","St. John's","NL","Rogers Communications Canada Inc.","571G","2019-09-11",
 709,809,"Available","N",,,,,,
 709,810,"Moratorium on Assignment","N",,,,,,
-709,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+709,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 709,812,"Available","N",,,,,,
 709,813,"Available","N",,,,,,
 709,814,"Available","N",,,,,,
@@ -35011,7 +35011,7 @@
 742,808,"Available","N",,,,,,
 742,809,"Available","N",,,,,,
 742,810,"Moratorium on Assignment","N",,,,,,
-742,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+742,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 742,812,"Available","N",,,,,,
 742,813,"Available","N",,,,,,
 742,814,"Available","N",,,,,,
@@ -35811,7 +35811,7 @@
 753,808,"Available","N",,,,,,
 753,809,"Available","N",,,,,,
 753,810,"Moratorium on Assignment","N",,,,,,
-753,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+753,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 753,812,"Available","N",,,,,,
 753,813,"Available","N",,,,,,
 753,814,"Available","N",,,,,,
@@ -36611,7 +36611,7 @@
 778,808,"In Service","N","Aldergrove","BC","TELUS Mobility","8301","2001-12-12",
 778,809,"In Service","N","Aldergrove","BC","TELUS Mobility","8301","2008-06-02",
 778,810,"Moratorium on Assignment","N",,,,,,
-778,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+778,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 778,812,"In Service","N","Vancouver","BC","ISP Telecom Inc.","4727","2011-12-22",
 778,813,"In Service","N","Vancouver","BC","ISP Telecom Inc.","4727","2011-12-22",
 778,814,"In Service","N","Vancouver","BC","Videotron Ltd.","787G","2017-07-18",
@@ -37411,7 +37411,7 @@
 780,808,"In Service","N","Lloydminster","AB","TELUS","8084",,
 780,809,"In Service","N","Edmonton","AB","Distributel","081E","2010-01-29",
 780,810,"Moratorium on Assignment","N",,,,,,
-780,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+780,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 780,812,"In Service","N","Bonnyville","AB","TELUS","8084",,
 780,813,"In Service","N","Bonnyville","AB","Rogers Communications Canada Inc. (Wireless)","8821","2000-06-19",
 780,814,"In Service","N","Grande Prairie","AB","TELUS","8084",,
@@ -38211,7 +38211,7 @@
 782,808,"In Service","N","Stewiacke","NS","ISP Telecom Inc.","4727","2021-12-02",
 782,809,"In Service","N","Truro","NS","ISP Telecom Inc.","4727","2021-12-02",
 782,810,"Moratorium on Assignment","N",,,,,,
-782,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+782,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 782,812,"In Service","N","Liverpool","NS","Iristel Inc.","154E","2021-02-10",
 782,813,"In Service","N","Liverpool","NS","Iristel Inc.","154E","2024-08-26",
 782,814,"Assigned","N","Freeport","NS","Rogers Communications Canada Inc. (Cable)","743B","2026-12-11",
@@ -39011,7 +39011,7 @@
 807,808,"In Service","N","Hudson","ON","Iristel Inc.","154E","2016-05-10",
 807,809,"In Service","N","Hudson","ON","Iristel Inc.","154E","2023-06-12",
 807,810,"Moratorium on Assignment","N",,,,,,
-807,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+807,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 807,812,"Available","N",,,,,,
 807,813,"Available","N",,,,,,
 807,814,"Available","N",,,,,,
@@ -39811,7 +39811,7 @@
 819,808,"In Service","N","St-Jovite","QC","TELUS Mobility","8303","2000-07-13",
 819,809,"In Service","N","Victoriaville","QC","Iristel Inc.","154E","2010-09-10",
 819,810,"Moratorium on Assignment","N",,,,,,
-819,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+819,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 819,812,"In Service","N","Sherbrooke","QC","Videotron Ltd.","8306","2008-10-02",
 819,813,"In Service","N","Perkins","QC","Videotron Ltd.","8306","2004-12-29",
 819,814,"In Service","N","Ste-Anne-du-Lac","QC","Videotron Ltd.","8306","2013-09-27",
@@ -40611,7 +40611,7 @@
 825,808,"In Service","N","Fox Creek","AB","Iristel Inc.","154E","2019-09-26","Limited availability - available outside the Lloydminster EAS area"
 825,809,"In Service","N","Grande Cache","AB","Iristel Inc.","154E","2019-09-26",
 825,810,"Moratorium on Assignment","N",,,,,,
-825,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+825,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 825,812,"In Service","N","Calgary","AB","Iristel Inc.","154E","2019-10-22",
 825,813,"In Service","N","Drumheller","AB","ISP Telecom Inc.","4727","2022-03-04",
 825,814,"In Service","N","Hanna","AB","ISP Telecom Inc.","4727","2022-03-04",
@@ -41411,7 +41411,7 @@
 851,808,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 851,809,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 851,810,"Moratorium on Assignment","N",,,,,,
-851,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+851,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 851,812,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 851,813,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
 851,814,"New NPA","N",,,,,,"Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date"
@@ -42211,7 +42211,7 @@
 867,808,"Available","N",,,,,,
 867,809,"In Service","N","Jean Marie River","NT","Northwestel","8092",,
 867,810,"Moratorium on Assignment","N",,,,,,
-867,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+867,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 867,812,"Available","N",,,,,,
 867,813,"Available","N",,,,,,
 867,814,"Available","N",,,,,,
@@ -43011,7 +43011,7 @@
 873,808,"In Service","N","Trois-Rivieres","QC","Iristel Inc.","154E","2019-10-18",
 873,809,"In Service","N","Ste-Agathe","QC","Iristel Inc.","154E","2024-06-24",
 873,810,"Moratorium on Assignment","N",,,,,,
-873,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+873,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 873,812,"Available","N",,,,,,
 873,813,"Available","N",,,,,,
 873,814,"Available","N",,,,,,
@@ -43811,7 +43811,7 @@
 879,808,"Available","N",,,,,,
 879,809,"Available","N",,,,,,
 879,810,"Moratorium on Assignment","N",,,,,,
-879,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+879,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 879,812,"Available","N",,,,,,
 879,813,"Available","N",,,,,,
 879,814,"Available","N",,,,,,
@@ -44611,7 +44611,7 @@
 902,808,"In Service","N","Georgetown","PE","TELUS Mobility","8303","2010-10-26",
 902,809,"In Service","N","Halifax","NS","TELUS Mobility","8303","2012-02-29",
 902,810,"Moratorium on Assignment","N",,,,,,
-902,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+902,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 902,812,"In Service","N","Charlottetown","PE","Iristel Inc.","154E","2011-10-12",
 902,813,"In Service","N","Charlottetown","PE","Iristel Inc.","154E","2012-02-23",
 902,814,"In Service","N","Truro","NS","Bragg Communications Inc.","421G","2011-03-17",
@@ -45411,7 +45411,7 @@
 905,808,"In Service","N","Oakville","ON","TELUS Mobility","8303","2000-10-04",
 905,809,"In Service","N","Oshawa","ON","TELUS Mobility","8303","2000-10-04",
 905,810,"Moratorium on Assignment","N",,,,,,
-905,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+905,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 905,812,"In Service","N","Streetsville","ON","Bell Canada","8051",,
 905,813,"In Service","N","Streetsville","ON","Bell Canada","8051",,
 905,814,"In Service","N","Streetsville","ON","Bell Canada","8051",,
@@ -46211,7 +46211,7 @@
 942,808,"Available","N",,,,,,
 942,809,"Available","N",,,,,,
 942,810,"Moratorium on Assignment","N",,,,,,
-942,811,"For Special Use","N",,,,,,"Non-Urgent Heath Care Telephone Triage Services"
+942,811,"For Special Use","N",,,,,,"Non-Urgent Health Care Telephone Triage Services"
 942,812,"Available","N",,,,,,
 942,813,"Available","N",,,,,,
 942,814,"Available","N",,,,,,
