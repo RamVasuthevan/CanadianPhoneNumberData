@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-20
+,,,,,,,,,2026-12-21
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -15201,7 +15201,7 @@
 418,998,"In Service","N","Quebec","QC","TELUS Mobility","8303","2002-09-30",
 418,999,"In Service","N","Quebec","QC","TELUS Mobility","8303","2001-09-26",
 428,200,"Available","N",,,,,,
-428,201,"Assigned","N","Saint John","NB","Bell Mobility Aliant","329A","2026-04-29",
+428,201,"In Service","N","Saint John","NB","Bell Mobility Aliant","329A","2026-04-29",
 428,202,"Available","N",,,,,,
 428,203,"Available","N",,,,,,
 428,204,"Available","N",,,,,,
@@ -31529,8 +31529,8 @@
 672,526,"Available","N",,,,,,
 672,527,"Available","N",,,,,,
 672,528,"Available","N",,,,,,
-672,529,"Being Recovered","N","Abbotsford","BC","TELUS","8086","2022-06-07",
-672,530,"Being Recovered","N","Abbotsford","BC","TELUS","8086","2022-06-07",
+672,529,"Recovered/Aging","N",,,,,,
+672,530,"Recovered/Aging","N",,,,,,
 672,531,"In Service","N","Abbotsford","BC","TELUS","8086","2022-02-16",
 672,532,"In Service","N","Vancouver","BC","TELUS","8086","2021-09-29",
 672,533,"In Service","N","Vancouver","BC","Rogers Communications Canada Inc. (Wireless)","8821","2023-06-05",
@@ -37609,7 +37609,7 @@
 782,206,"In Service","N","Amherst","NS","ISP Telecom Inc.","4727","2021-11-26",
 782,207,"In Service","N","Bridgewater","NS","ISP Telecom Inc.","4727","2021-11-26",
 782,208,"In Service","N","Weymouth","NS","Iristel Inc.","154E","2024-08-26",
-782,209,"Assigned","N","Halifax","NS","Bell Mobility Aliant","329A","2026-04-29",
+782,209,"In Service","N","Halifax","NS","Bell Mobility Aliant","329A","2026-04-29",
 782,210,"Available","N",,,,,,
 782,211,"For Special Use","N",,,,,,"Public Information and Referral Services"
 782,212,"In Service","N","Alberton","PE","Iristel Inc.","154E","2021-02-10",
@@ -43201,7 +43201,7 @@
 873,998,"In Service","N","Ville-Marie","QC","TELUS Mobility","8303","2016-07-13",
 873,999,"In Service","N","Amos","QC","TELUS Mobility","8303","2016-05-12",
 879,200,"Available","N",,,,,,
-879,201,"Assigned","N","St. John's","NL","Bell Mobility Aliant","329A","2026-04-29",
+879,201,"In Service","N","St. John's","NL","Bell Mobility Aliant","329A","2026-04-29",
 879,202,"Available","N",,,,,,
 879,203,"Available","N",,,,,,
 879,204,"Available","N",,,,,,
