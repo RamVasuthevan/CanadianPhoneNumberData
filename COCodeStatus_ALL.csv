@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-22
+,,,,,,,,,2026-12-23
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -11224,7 +11224,7 @@
 368,221,"In Service","N","Sexsmith","AB","Bragg Communications Inc.","421G","2026-06-11",
 368,222,"In Service","N","Edmonton","AB","IXICA Communications Inc.","812H","2022-04-11",
 368,223,"In Service","N","Wembley","AB","Bragg Communications Inc.","421G","2026-06-11",
-368,224,"Available","N",,,,,,
+368,224,"Assigned","N","Edmonton","AB","The Internet Centre Canada Inc.","555K","2026-12-23",
 368,225,"Available","N",,,,,,
 368,226,"Available","N",,,,,,
 368,227,"Available","N",,,,,,
@@ -27145,7 +27145,7 @@
 584,942,"Available","N",,,,,,
 584,943,"Available","N",,,,,,
 584,944,"Available","N",,,,,,
-584,945,"Recovered/Aging","N",,,,,,
+584,945,"Available","N",,,,,,
 584,946,"Recovered/Aging","N",,,,,,
 584,947,"Available","N",,,,,,
 584,948,"Available","N",,,,,,
