@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-23
+,,,,,,,,,2026-12-24
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -11225,9 +11225,9 @@
 368,222,"In Service","N","Edmonton","AB","IXICA Communications Inc.","812H","2022-04-11",
 368,223,"In Service","N","Wembley","AB","Bragg Communications Inc.","421G","2026-06-11",
 368,224,"Assigned","N","Edmonton","AB","The Internet Centre Canada Inc.","555K","2026-12-23",
-368,225,"Available","N",,,,,,
-368,226,"Available","N",,,,,,
-368,227,"Available","N",,,,,,
+368,225,"Assigned","N","Calgary","AB","The Internet Centre Canada Inc.","555K","2026-12-24",
+368,226,"Assigned","N","Lethbridge","AB","The Internet Centre Canada Inc.","555K","2026-12-24",
+368,227,"Assigned","N","Drayton Valley","AB","The Internet Centre Canada Inc.","555K","2026-12-24",
 368,228,"In Service","N","Lethbridge","AB","Rogers Communications Canada Inc. (Wireless)","8821","2023-06-05",
 368,229,"Available","N",,,,,,
 368,230,"Available","N",,,,,,
