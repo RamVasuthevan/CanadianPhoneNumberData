@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-28
+,,,,,,,,,2026-12-29
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -4745,7 +4745,7 @@
 257,942,"Available","N",,,,,,
 257,943,"Available","N",,,,,,
 257,944,"Available","N",,,,,,
-257,945,"Assigned","N","Vancouver","BC","TELUS","8086","2026-10-15",
+257,945,"In Service","N","Vancouver","BC","TELUS","8086","2026-10-15",
 257,946,"Recovered/Aging","N",,,,,,
 257,947,"Recovered/Aging","N",,,,,,
 257,948,"TBP Test Code","Y","Terrace","BC","CityWest Cable (North) Corp - BC","705F","2025-10-09","TBP Test Code"
@@ -11145,7 +11145,7 @@
 367,942,"In Service","N","Riviere-du-Loup","QC","Iristel Inc.","154E","2024-12-03",
 367,943,"Available","N",,,,,,
 367,944,"Available","N",,,,,,
-367,945,"Assigned","N","Rimouski","QC","TELUS Quebec","8083","2026-10-15",
+367,945,"In Service","N","Rimouski","QC","TELUS Quebec","8083","2026-10-15",
 367,946,"Recovered/Aging","N",,,,,,
 367,947,"Available","N",,,,,,
 367,948,"Available","N",,,,,,
@@ -16710,7 +16710,7 @@
 431,907,"In Service","N","Bowsman","MB","Westman Media Cooperative Ltd","120F","2021-08-19",
 431,908,"In Service","N","Clear Lake","MB","Westman Media Cooperative Ltd","120F","2021-08-19",
 431,909,"In Service","N","Mafeking","MB","Westman Media Cooperative Ltd","120F","2022-06-27",
-431,910,"Assigned","N","Pine River","MB","Westman Media Cooperative Ltd","120F","2026-07-13",
+431,910,"In Service","N","Pine River","MB","Westman Media Cooperative Ltd","120F","2026-07-13",
 431,911,"For Special Use","N",,,,,,"Emergency Services"
 431,912,"Assigned","N","Ethelbert","MB","Westman Media Cooperative Ltd","120F","2026-07-13",
 431,913,"Available","N",,,,,,
