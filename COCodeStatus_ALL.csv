@@ -1,5 +1,5 @@
 "NPA","CO Code (NXX)","Status","Pooled","Exchange Area","Province","Company","OCN","Date Assigned","Remarks"
-,,,,,,,,,2026-12-31
+,,,,,,,,,2027-01-01
 204,200,"In Service","N","Winnipeg","MB","ISP Telecom Inc.","4727","2014-09-12",
 204,201,"In Service","N","Winnipeg","MB","Zayo Canada Inc.","8304","2004-08-03",
 204,202,"In Service","N","Winnipeg","MB","Fibernetics Corporation","464D","2013-07-12",
@@ -4747,7 +4747,7 @@
 257,944,"Available","N",,,,,,
 257,945,"In Service","N","Vancouver","BC","TELUS","8086","2026-10-15",
 257,946,"Recovered/Aging","N",,,,,,
-257,947,"Recovered/Aging","N",,,,,,
+257,947,"Available","N",,,,,,
 257,948,"TBP Test Code","Y","Terrace","BC","CityWest Cable (North) Corp - BC","705F","2025-10-09","TBP Test Code"
 257,949,"Available","N",,,,,,
 257,950,"For Special Use","N",,,,,,"F.G. 'B' Access"
